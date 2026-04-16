@@ -73,4 +73,4 @@ Account created successfully. Account number: ACC0001
 
 ## Author
 
-**Unathi Kofi** — [GitHub](https://github.com/YOUR_USERNAME)
+**Unathi Kofi** — [GitHub](https://github.com/ukofi)
